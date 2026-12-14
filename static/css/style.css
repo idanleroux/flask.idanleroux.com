@@ -195,6 +195,25 @@ p { margin: 0 0 var(--space-3); }
 .more-projects a { color: var(--accent); font-weight: 600; }
 .more-projects a:hover { color: var(--text); }
 
+/* Experience cards (portfolio) */
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+.experience-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+}
+.experience-card h4 { margin: 0 0 var(--space-1); font-size: var(--text-lg); color: var(--text); }
+.experience-meta { font-size: var(--text-sm); color: var(--muted); margin: 0 0 var(--space-2); }
+.experience-desc { font-size: var(--text-sm); color: var(--text); margin: 0; line-height: 1.5; }
+
 /* Responsive */
 @media (max-width: 768px) {
   .site-header .container { flex-direction: column; gap: var(--space-2); height: auto; padding: var(--space-2) var(--space-3); }
