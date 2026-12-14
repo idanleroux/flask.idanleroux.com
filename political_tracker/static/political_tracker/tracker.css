@@ -86,23 +86,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   padding: 0 var(--space-3);
 }
 
-/* Site header */
-.site-wrapper { display: flex; flex-direction: column; min-height: 100vh; }
-.site-header {
-  border-bottom: 1px solid var(--border);
-  background: var(--surface);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-.site-header .container { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-.site-title { margin: 0; font-size: var(--text-lg); font-weight: 700; }
-.site-title a { color: var(--text); }
-.site-title a:hover { background: transparent; color: var(--accent); }
-.site-nav { display: flex; gap: var(--space-3); }
-.nav-link { padding: var(--space-1) var(--space-2); font-size: var(--text-sm); font-weight: 500; border-radius: 2px; }
-.nav-link--active { background: var(--surface-2); color: var(--accent); }
-
 /* Main */
 .site-main { flex: 1; padding: var(--space-5) 0; }
 
