@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Portfolio — IdanLeRoux.com{% endblock %}
+
+{% block content %}
+<section class="section-card portfolio-header">
+  <h2>Portfolio</h2>
+  <p class="lead">A selection of my GitHub projects. I'll keep adding better descriptions as I document more of the work I've done — including AWS, OpenCode, and my T-level coursework.</p>
+</section>
+
+<section class="section-card project-list">
+  <h3>Featured projects</h3>
+  <div class="project-grid">
+    <article class="project-card">
+      <h4>Political Tracker</h4>
+      <p class="project-meta"><strong>Python, Flask, PostgreSQL</strong> &middot; This website</p>
+      <p class="project-desc">A voting-record tracker for current UK MPs and US members of Congress. Browse members by chamber, view voting stats, compare two members' agreement, and explore constituency/state maps.</p>
+      <a href="{{ url_for('political_tracker.landing') }}" class="project-link" target="_blank" rel="noopener">Open tracker &rarr;</a>
+    </article>
+    <article class="project-card">
+      <h4>ToKa Fitness Mock</h4>
+      <p class="project-meta"><strong>Python</strong> &middot; Exeter College OSP project</p>
+      <p class="project-desc">A fitness-application mock built as part of my Exeter College OSP coursework project.</p>
+      <a href="https://github.com/idanleroux/Exeter_ToKa_Fitness_Mock" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </article>
+    <article class="project-card">
+      <h4>Dimensional Search (VR Memory Game)</h4>
+      <p class="project-meta"><strong>Unity / C#</strong> &middot; Exeter University intern exchange</p>
+      <p class="project-desc">A visual-search and working-memory VR experiment built in Unity (2D &amp; 3D). I was project lead and Unity developer on this intern exchange to Exeter University.</p>
+      <a href="https://github.com/idanleroux/memory_VR_intern_2026-27" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </article>
+    <article class="project-card">
+      <h4>exe-dream-diary</h4>
+      <p class="project-meta"><strong>Exeter College</strong> &middot; In-class project</p>
+      <p class="project-desc">A dream-diary practice project built as part of my Exeter College coursework.</p>
+      <a href="https://github.com/idanleroux/exe-dream-diary" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </article>
+  </div>
+  <p class="more-projects"><a href="https://github.com/idanleroux?tab=repositories" target="_blank" rel="noopener">See all my repositories &rarr;</a></p>
+</section>
+{% endblock %}

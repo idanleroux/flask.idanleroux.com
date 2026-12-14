@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Idan le Roux — IdanLeRoux.com{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="container">
+        <h1 class="site-title"><a href="{{ url_for('home') }}">IdanLeRoux.com</a></h1>
+        <nav class="site-nav">
+          <a href="{{ url_for('home') }}" class="nav-link {% if request.endpoint == 'home' %}nav-link--active{% endif %}" aria-current="{% if request.endpoint == 'home' %}page{% endif %}">Home</a>
+          <a href="{{ url_for('portfolio') }}" class="nav-link {% if request.endpoint == 'portfolio' %}nav-link--active{% endif %}">Portfolio</a>
+          <a href="{{ url_for('political_tracker.landing') }}" class="nav-link {% if request.endpoint and request.endpoint.startswith('political_tracker') %}nav-link--active{% endif %}">Political Tracker</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main container">
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> IdanLeRoux.com.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>

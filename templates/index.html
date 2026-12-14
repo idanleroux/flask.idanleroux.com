@@ -1,87 +1,83 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Idan le Roux — IdanLeRoux.com</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
-  <div class="page">
-    <header class="site-header">
-      <div class="container">
-        <h1 class="site-title"><a href="{{ url_for('home') }}">IdanLeRoux.com</a></h1>
-        <nav class="site-nav">
-          <a href="{{ url_for('home') }}" class="nav-link nav-link--active" aria-current="page">Home</a>
-          <a href="{{ url_for('political_tracker.landing') }}" class="nav-link">Political Tracker</a>
-        </nav>
-      </div>
-    </header>
+{% extends "base.html" %}
 
-    <main class="site-main container">
-      <section class="hero">
-        <img src="{{ url_for('static', filename='banner.svg') }}" alt="Navy blue hero background" class="hero-banner">
-        <div>
-          <h1 class="hero-title">Hi there, I'm <span class="hero-name">Idan le Roux</span> 👋</h1>
-          <p class="hero-subtitle">🎓 DSD T-level student at Exeter College • 💻 Python, HTML/CSS, C#</p>
-        </div>
-      </section>
+{% block title %}Idan le Roux — IdanLeRoux.com{% endblock %}
 
-      <section class="section-card about">
-        <h2>About Me</h2>
-        <p class="lead">I'm Idan, a DSD T-level student at Exeter College passionate about building things with code. I enjoy creating web applications and exploring new technologies through hands-on projects.</p>
-        <ul class="checklist">
-          <li>🔭 I'm currently studying the DSD T-level at Exeter College</li>
-          <li>🌱 I'm currently learning Python, HTML/CSS, and expanding my C# skills</li>
-          <li>🏫 Work placement project at Exeter University using C# and Unity — I'm co-team-leader</li>
-          <li>💬 Ask me about Python, web development, or my college course</li>
-          <li>👔 I enjoy leadership in team groups and taking charge on projects — I was a project lead on an AWS work placement</li>
-          <li>🤖 Experience with AI development through both my course and my own development</li>
-          <li>📫 How to reach me: via GitHub issues or email</li>
-        </ul>
-      </section>
-
-      <section class="section-card experience">
-        <h2>Experience</h2>
-        <ul class="experience-list">
-          <li>Home projects using OpenCode and Git</li>
-          <li>Worked with Amazon Web Services</li>
-          <li>Worked with Exeter University</li>
-          <li>T-level from Exeter College</li>
-        </ul>
-      </section>
-
-      <section class="section-card tech">
-        <h2>Technologies &amp; Tools</h2>
-        <div class="badges">
-          <a href="https://python.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
-          <a href="https://developer.mozilla.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
-          <a href="https://developer.mozilla.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
-          <a href="https://dotnet.microsoft.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"></a>
-          <a href="https://git-scm.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
-          <a href="https://github.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-        </div>
-      </section>
-
-      <section class="section-card github-stats">
-        <h2>GitHub Stats</h2>
-        <a href="https://github.com/idanleroux?tab=repositories" target="_blank" rel="noopener">
-          <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idanleroux&theme=tokyonight" alt="Idan's GitHub stats">
-        </a>
-      </section>
-
-      <nav class="cta">
-        <a href="{{ url_for('political_tracker.landing') }}" class="btn btn--primary">Open Political Tracker &rarr;</a>
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <p>&copy; <span id="year"></span> IdanLeRoux.com.</p>
-      </div>
-    </footer>
+{% block content %}
+<section class="hero">
+  <img src="{{ url_for('static', filename='banner.svg') }}" alt="Navy blue hero background" class="hero-banner">
+  <div>
+    <h1 class="hero-title">Hi there, I'm <span class="hero-name">Idan le Roux</span> 👋</h1>
+    <p class="hero-subtitle">🎓 DSD T-level student at Exeter College • 💻 Python, HTML/CSS, C#</p>
   </div>
+</section>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<section class="section-card about">
+  <h2>About Me</h2>
+  <p class="lead">I'm Idan, a DSD T-level student at Exeter College passionate about building things with code. I enjoy creating web applications and exploring new technologies through hands-on projects.</p>
+  <ul class="checklist">
+    <li>🔭 I'm currently studying the DSD T-level at Exeter College</li>
+    <li>🌱 I'm currently learning Python, HTML/CSS, and expanding my C# skills</li>
+    <li>🏫 Work placement project at Exeter University using C# and Unity — I'm co-team-leader</li>
+    <li>💬 Ask me about Python, web development, or my college course</li>
+    <li>👔 I enjoy leadership in team groups and taking charge on projects — I was a project lead on an AWS work placement</li>
+    <li>🤖 Experience with AI development through both my course and my own development</li>
+    <li>📫 How to reach me: via GitHub issues or email</li>
+  </ul>
+</section>
+
+<section class="section-card experience">
+  <h2>Experience</h2>
+  <ul class="experience-list">
+    <li>Home projects using OpenCode and Git</li>
+    <li>Worked with Amazon Web Services</li>
+    <li>Worked with Exeter University</li>
+    <li>T-level from Exeter College</li>
+  </ul>
+</section>
+
+<section class="section-card tech">
+  <h2>Technologies &amp; Tools</h2>
+  <div class="badges">
+    <a href="https://python.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+    <a href="https://developer.mozilla.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
+    <a href="https://developer.mozilla.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
+    <a href="https://dotnet.microsoft.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"></a>
+    <a href="https://git-scm.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
+    <a href="https://github.com" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  </div>
+</section>
+
+<section class="section-card github-stats">
+  <h2>GitHub Stats</h2>
+  <a href="https://github.com/idanleroux?tab=repositories" target="_blank" rel="noopener">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idanleroux&theme=tokyonight" alt="Idan's GitHub stats">
+  </a>
+</section>
+
+<section class="section-card top-projects">
+  <h2>Top Projects</h2>
+  <p class="lead">A couple of projects I'm showing off — more to come.</p>
+  <div class="project-grid">
+    <article class="project-card">
+      <h3>ToKa Fitness Mock</h3>
+      <p class="project-meta"><strong>Python</strong> &middot; Exeter College OSP project</p>
+      <p class="project-desc">A fitness-application mock built as part of my Exeter College OSP (Oxford, Cambridge and RSA-style) coursework project.</p>
+      <a href="https://github.com/idanleroux/Exeter_ToKa_Fitness_Mock" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </article>
+    <article class="project-card">
+      <h3>Dimensional Search (VR Memory Game)</h3>
+      <p class="project-meta"><strong>Unity / C#</strong> &middot; Exeter University intern exchange</p>
+      <p class="project-desc">A visual-search and working-memory VR experiment built in Unity (2D &amp; 3D). I was project lead and Unity developer on this intern exchange to Exeter University.</p>
+      <a href="https://github.com/idanleroux/memory_VR_intern_2026-27" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<section class="section-card projects">
+  <h2>Projects</h2>
+  <p class="project-lead">More of my work lives here — I'll keep adding projects as I build them.</p>
+  <div class="project-cta">
+    <a href="{{ url_for('political_tracker.landing') }}" class="btn btn--primary">Open Political Tracker &rarr;</a>
+  </div>
+</section>
+{% endblock %}
