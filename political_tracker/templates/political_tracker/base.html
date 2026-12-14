@@ -13,10 +13,7 @@
     <header class="site-header">
       <div class="container">
         <h1 class="site-title"><a href="{{ url_for('home') }}">IdanLeRoux.com</a></h1>
-        <nav class="site-nav">
-          <a href="{{ url_for('home') }}" class="nav-link">Home</a>
-          <a href="{{ url_for('political_tracker.landing') }}" class="nav-link nav-link--active">Political Tracker</a>
-        </nav>
+        {% include "_navbar.html" %}
       </div>
     </header>
 
