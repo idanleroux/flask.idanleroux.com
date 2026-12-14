@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="bannerTitle">
+  <title id="bannerTitle">Navy blue hero background</title>
+  <rect width="1200" height="300" fill="#0a1224"/>
+  <circle cx="600" cy="150" r="220" fill="#101c36" opacity="0.7"/>
+  <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#4f8cff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#4f8cff" stop-opacity="0"/>
+  </linearGradient>
+  <rect width="1200" height="300" fill="url(#heroGrad)"/>
+  <text x="600" y="158" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" fill="#e8edf7" text-anchor="middle" font-weight="600" opacity="0.2">Idan le Roux</text>
+  <path d="M300 220 Q 600 140 900 220" fill="none" stroke="#263a63" stroke-width="6" stroke-linecap="round"/>
+  <path d="M340 210 Q 600 120 860 210" fill="none" stroke="#4f8cff" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+</svg>
