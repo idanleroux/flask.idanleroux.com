@@ -27,9 +27,9 @@
         </div>
       </section>
 
-      <section class="about">
+      <section class="section-card about">
         <h2>About Me</h2>
-        <p>I'm Idan, a DSD T-level student at Exeter College passionate about building things with code. I enjoy creating web applications and exploring new technologies through hands-on projects.</p>
+        <p class="lead">I'm Idan, a DSD T-level student at Exeter College passionate about building things with code. I enjoy creating web applications and exploring new technologies through hands-on projects.</p>
         <ul class="checklist">
           <li>🔭 I'm currently studying the DSD T-level at Exeter College</li>
           <li>🌱 I'm currently learning Python, HTML/CSS, and expanding my C# skills</li>
@@ -41,7 +41,7 @@
         </ul>
       </section>
 
-      <section class="experience">
+      <section class="section-card experience">
         <h2>Experience</h2>
         <ul class="experience-list">
           <li>Home projects using OpenCode and Git</li>
@@ -51,7 +51,7 @@
         </ul>
       </section>
 
-      <section class="tech">
+      <section class="section-card tech">
         <h2>Technologies &amp; Tools</h2>
         <div class="badges">
           <a href="https://python.org" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
@@ -63,15 +63,15 @@
         </div>
       </section>
 
-      <section class="github-stats">
+      <section class="section-card github-stats">
         <h2>GitHub Stats</h2>
         <a href="https://github.com/idanleroux?tab=repositories" target="_blank" rel="noopener">
           <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idanleroux&theme=tokyonight" alt="Idan's GitHub stats">
         </a>
       </section>
 
-      <nav class="cta" style="text-align: center;">
-        <a href="{{ url_for('political_tracker.landing') }}" class="btn">Political Tracker &rarr;</a>
+      <nav class="cta">
+        <a href="{{ url_for('political_tracker.landing') }}" class="btn btn--primary">Open Political Tracker &rarr;</a>
       </nav>
     </main>
 
